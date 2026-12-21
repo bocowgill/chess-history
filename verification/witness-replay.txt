@@ -1,0 +1,13 @@
+PASS: all four PGN prefixes equal the move lists emitted by Lean
+case 1, Ka2: claim=False, all 9 legal replies allow Rf8#
+case 1, Kb1: claim=True, all 9 legal replies allow Rf8#
+case 2, Ka2: claim=True, all 9 legal replies allow Rf8#
+case 2, Kb1: claim=False, all 9 legal replies allow Rf8#
+case 3, Ka2: claim=True, all 9 legal replies allow Rf8#
+case 3, Kb1: claim=True, all 9 legal replies allow Rf8#
+case 4, Ka2: claim=False, all 9 legal replies allow Rf8#
+case 4, Kb1: claim=True, all 9 legal replies allow Rf8#
+equal current + exactly 95 predecessors, equal length and claim bit
+equal current + exactly 96 predecessors, equal length and claim bit
+after Ka2: equal current + 97 previous positions, different claim availability
+PASS: all four complete main lines reach mate without automatic outcomes in their prefixes

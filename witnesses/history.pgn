@@ -1,0 +1,39 @@
+[Event "W007 memory theorem"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "1"]
+[White "White"]
+[Black "Black"]
+[Result "*"]
+
+1. d4 h6 2. Bxh6 e5 3. Bxg7 exd4 4. Qxd4 Rxh2 5. Qxa7 Rxh1 6. Qxb7 Rxg1 7. Qxc8 Rxg2 8. Qxb8 Rxa2 9. Rxa2 Rxf2 10. Ra7 Bxg7 11. Rxc7 d5 12. Rxf7 d4 13. Nc3 d3 14. Kd1 Ne7 15. Kc1 Nc6 16. Qb6 Na5 17. Kb1 Bh6 18. Ka1 Bc1 19. Nd5 Qd6 20. Ne7 Qg6 21. Qxg6 Rxe2 22. Bh3 Rxe7 23. Bd7+ Rxd7 24. Rxd7+ Kf8 25. Qd6+ Kg8 26. Qg6+ Kh8 27. c4 Nxc4 28. Rf7 Na5 29. Kb1 d2 30. Ka1 Nc6 31. Kb1 Na5 32. Ka1 Nc6 33. Ka2 Na5 34. Ka1 Nc6 35. Qd6 Kg8 36. Rf6 Kh7 37. Rf5 Kh8 38. Rf7 Na5 39. Qd5 Nc6 40. Qc5 Na5 41. Qd5 Nc6 42. Qd6 Na5 43. Qd5 Nc6 44. Qd6 Na5 45. Qe6 Nc6 46. Qe7 Na5 47. Qe6 Nc6 48. Qe7 Na5 49. Qe6 Nc6 50. Qe7 Na5 51. Qd7 Nc6 52. Qd3 Na5 53. Qd7 Nc6 54. Qd3 Na5 55. Qd7 Nc6 56. Qd3 Na5 57. Qe3 Nc6 58. Qe2 Na5 59. Qe3 Nc6 60. Qe2 Na5 61. Qe3 Nc6 62. Qe2 Na5 63. Qf2 Nc6 64. Qf3 Na5 65. Qf2 Nc6 66. Qf3 Na5 67. Qf2 Nc6 68. Qf3 Na5 69. Qg3 Nc6 70. Qg5 Na5 71. Qg3 Nc6 72. Qg5 Na5 73. Qg3 Nc6 74. Qg5 Na5 75. Qg4 Nc6 76. Qg3 Na5 77. Qg6 Nb3+ { Only Ka2 wins. } 78. Ka2 { No claim. Every legal reply allows mate. } ( 78. Kb1 { Black can claim by announcing Na5. Illustration if play continues. } 78... Na5 79. Rf8# ) 78... Na5 79. Rf8# *
+
+[Event "W007 memory theorem"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "2"]
+[White "White"]
+[Black "Black"]
+[Result "*"]
+
+1. d4 h6 2. Bxh6 e5 3. Bxg7 exd4 4. Qxd4 Rxh2 5. Qxa7 Rxh1 6. Qxb7 Rxg1 7. Qxc8 Rxg2 8. Qxb8 Rxa2 9. Rxa2 Rxf2 10. Ra7 Bxg7 11. Rxc7 d5 12. Rxf7 d4 13. Nc3 d3 14. Kd1 Ne7 15. Kc1 Nc6 16. Qb6 Na5 17. Kb1 Bh6 18. Ka1 Bc1 19. Nd5 Qd6 20. Ne7 Qg6 21. Qxg6 Rxe2 22. Bh3 Rxe7 23. Bd7+ Rxd7 24. Rxd7+ Kf8 25. Qd6+ Kg8 26. Qg6+ Kh8 27. c4 Nxc4 28. Rf7 Na5 29. Ka2 d2 30. Ka1 Nc6 31. Kb1 Na5 32. Ka1 Nc6 33. Ka2 Na5 34. Ka1 Nc6 35. Qd6 Kg8 36. Rf6 Kh7 37. Rf5 Kh8 38. Rf7 Na5 39. Qd5 Nc6 40. Qc5 Na5 41. Qd5 Nc6 42. Qd6 Na5 43. Qd5 Nc6 44. Qd6 Na5 45. Qe6 Nc6 46. Qe7 Na5 47. Qe6 Nc6 48. Qe7 Na5 49. Qe6 Nc6 50. Qe7 Na5 51. Qd7 Nc6 52. Qd3 Na5 53. Qd7 Nc6 54. Qd3 Na5 55. Qd7 Nc6 56. Qd3 Na5 57. Qe3 Nc6 58. Qe2 Na5 59. Qe3 Nc6 60. Qe2 Na5 61. Qe3 Nc6 62. Qe2 Na5 63. Qf2 Nc6 64. Qf3 Na5 65. Qf2 Nc6 66. Qf3 Na5 67. Qf2 Nc6 68. Qf3 Na5 69. Qg3 Nc6 70. Qg5 Na5 71. Qg3 Nc6 72. Qg5 Na5 73. Qg3 Nc6 74. Qg5 Na5 75. Qg4 Nc6 76. Qg3 Na5 77. Qg6 Nb3+ { Only Kb1 wins. } 78. Ka2 { Black can claim by announcing Na5. Illustration if play continues. } ( 78. Kb1 { No claim. Every legal reply allows mate. } 78... Na5 79. Rf8# ) 78... Na5 79. Rf8# *
+
+[Event "W007 memory theorem"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "3"]
+[White "White"]
+[Black "Black"]
+[Result "*"]
+
+1. d4 h6 2. Bxh6 e5 3. Bxg7 exd4 4. Qxd4 Rxh2 5. Qxa7 Rxh1 6. Qxb7 Rxg1 7. Qxc8 Rxg2 8. Qxb8 Rxa2 9. Rxa2 Rxf2 10. Ra7 Bxg7 11. Rxc7 d5 12. Rxf7 d4 13. Nc3 d3 14. Kd1 Ne7 15. Kc1 Nc6 16. Qb6 Na5 17. Kb1 Bh6 18. Ka1 Bc1 19. Nd5 Qd6 20. Ne7 Qg6 21. Qxg6 Rxe2 22. Bh3 Rxe7 23. Bd7+ Rxd7 24. Re7+ Kf8 25. Qd6 Kg8 26. Qg6+ Kh8 27. c4 Nxc4 28. Ka2 Na5 29. Re1 Rf7 30. Rf1 d2 31. Rf5 Nb3 32. Rxf7 Na5 33. Kb1 Nb3 34. Ka2 Nc5 35. Ka1 Nb3+ 36. Kb1 Na5 37. Ka1 Nb3+ 38. Kb1 Na5 39. Ka1 Nc6 40. Qd6 Kg8 41. Rf6 Kh7 42. Rf5 Kh8 43. Rf7 Na5 44. Qd5 Nc6 45. Qc5 Na5 46. Qd5 Nc6 47. Qd6 Na5 48. Qe6 Nc6 49. Qe7 Na5 50. Qe6 Nc6 51. Qe7 Na5 52. Qe6 Nc6 53. Qe7 Na5 54. Qd7 Nc6 55. Qd3 Na5 56. Qd7 Nc6 57. Qd3 Na5 58. Qd7 Nc6 59. Qd3 Na5 60. Qe3 Nc6 61. Qe2 Na5 62. Qe3 Nc6 63. Qe2 Na5 64. Qe3 Nc6 65. Qe2 Na5 66. Qf2 Nc6 67. Qf3 Na5 68. Qf2 Nc6 69. Qf3 Na5 70. Qf2 Nc6 71. Qf3 Na5 72. Qg3 Nc6 73. Qg5 Na5 74. Qg3 Nc6 75. Qg5 Na5 76. Qg3 Nc6 77. Qg5 Na5 78. Qg4 Nc6 79. Qg3 Na5 80. Qg6 Nb3+ { White can claim now. Both moves on the board allow Black to claim. } 81. Ka2 { Black can claim now. Illustration if play continues. } ( 81. Kb1 { Black can claim now. Illustration if play continues. } 81... Na5 82. Rf8# ) 81... Na5 82. Rf8# *
+
+[Event "W007 memory theorem"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "4"]
+[White "White"]
+[Black "Black"]
+[Result "*"]
+
+1. d4 h6 2. Bxh6 e5 3. Bxg7 exd4 4. Qxd4 Rxh2 5. Qxa7 Rxh1 6. Qxb7 Rxg1 7. Qxc8 Rxg2 8. Qxb8 Rxa2 9. Rxa2 Rxf2 10. Ra7 Bxg7 11. Rxc7 d5 12. Rxf7 d4 13. Nc3 d3 14. Kd1 Ne7 15. Kc1 Nc6 16. Qb6 Na5 17. Kb1 Bh6 18. Ka1 Bc1 19. Nd5 Qd6 20. Ne7 Qg6 21. Qxg6 Rxe2 22. Bh3 Rxe7 23. Bd7+ Rxd7 24. Re7+ Kf8 25. Qd6 Kg8 26. Qg6+ Kh8 27. c4 Nxc4 28. Ka2 Na5 29. Re1 Rf7 30. Rf1 d2 31. Rf5 Nc6 32. Rxf7 Na5 33. Kb1 Nb3 34. Ka2 Nc5 35. Ka1 Nb3+ 36. Kb1 Na5 37. Ka1 Nb3+ 38. Kb1 Na5 39. Ka1 Nc6 40. Qd6 Kg8 41. Rf6 Kh7 42. Rf5 Kh8 43. Rf7 Na5 44. Qd5 Nc6 45. Qc5 Na5 46. Qd5 Nc6 47. Qd6 Na5 48. Qe6 Nc6 49. Qe7 Na5 50. Qe6 Nc6 51. Qe7 Na5 52. Qe6 Nc6 53. Qe7 Na5 54. Qd7 Nc6 55. Qd3 Na5 56. Qd7 Nc6 57. Qd3 Na5 58. Qd7 Nc6 59. Qd3 Na5 60. Qe3 Nc6 61. Qe2 Na5 62. Qe3 Nc6 63. Qe2 Na5 64. Qe3 Nc6 65. Qe2 Na5 66. Qf2 Nc6 67. Qf3 Na5 68. Qf2 Nc6 69. Qf3 Na5 70. Qf2 Nc6 71. Qf3 Na5 72. Qg3 Nc6 73. Qg5 Na5 74. Qg3 Nc6 75. Qg5 Na5 76. Qg3 Nc6 77. Qg5 Na5 78. Qg4 Nc6 79. Qg3 Na5 80. Qg6 Nb3+ { White can claim now but can win with Ka2. } 81. Ka2 { No claim. Every legal reply allows mate. } ( 81. Kb1 { Black can claim now. Illustration if play continues. } 81... Na5 82. Rf8# ) 81... Na5 82. Rf8# *

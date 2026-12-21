@@ -1,0 +1,169 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Sharp history windows for optimal play and valuation in chess"
+  description: >-
+    We determine the exact number of previous full positions required for
+    three tasks in a formal chess model. Observers receive the full current
+    position, including flags and the halfmove clock, and a suffix of the
+    history. With no additional information, 96 previous positions suffice
+    and are necessary to preserve every attainable win, while optimal play
+    and exact win/draw/loss valuation each require 98. When the observer also
+    receives a bit indicating CanClaimDraw (claim availability at live games), the respective
+    minima are 96, 96 and 97. The strategy must be one legal policy for
+    either seat at every reachable game. The model represents a valid draw
+    claim as an atomic action even when justified by an announced move.
+    The upper bounds are existence results. Reachable pairs of histories
+    prove necessity; the winning-policy lower bound holds even with game
+    length supplied. The result concerns the specified observation format.
+  authors:
+    - "Bo Cowgill"
+  responsible_maintainers:
+    - "Bo Cowgill"
+  license: "Apache-2.0"
+
+classification:
+  arxiv: ["math.CO", "cs.GT"]
+  msc2020: ["91A50", "91A46"]
+
+sources:
+  - title: "Sharp history windows for optimal play and valuation in chess"
+    type: "original-proof"
+    relationship: "other"
+    note: "The present project establishes the sharp suffix thresholds. Related work is discussed in novelty-audit.md."
+  - title: "Backward Induction and the Game-Theoretic Analysis of Chess"
+    authors: ["Christian Ewerhart"]
+    id: "https://ewerhart.net/files/2002%20Ewerhart%20GEB%20Backward%20Induction.pdf"
+    type: "paper"
+    relationship: "background"
+    location: "Theorem 2 and appendix, pp. 211–214"
+    note: "An earlier history representation and continuation-equivalence result under different draw rules."
+  - title: "Repetition does not change the game-theoretic value of chess"
+    authors: ["Mehmet Mars Seven"]
+    id: "https://kclpure.kcl.ac.uk/ws/portalfiles/portal/386663587/repetition-in-chess.pdf"
+    type: "preprint"
+    relationship: "background"
+    location: "Lemma 1, Theorem 1 and Corollary 1"
+    note: "Clock monotonicity and nonrepeating winning strategies for the fresh-start problem."
+  - title: "SolveChess history notes"
+    id: "https://github.com/ElodinLaarz/solve-chess/blob/f39d5c0439e9686ae1fc5a6130a25650570db3b9/HISTORY.md"
+    type: "other"
+    relationship: "background"
+    note: "Related Lean fixed-history value reduction and per-input positional strategy results."
+  - title: "Towards a Unified Theory of State Abstraction for MDPs"
+    authors: ["Lihong Li", "Thomas J. Walsh", "Michael L. Littman"]
+    id: "https://thomasjwalsh.net/pub/aima06Towards.pdf"
+    type: "paper"
+    relationship: "background"
+    note: "Distinguishes abstractions preserving an optimal action and its value from those preserving an action alone."
+  - title: "FIDE Laws of Chess"
+    id: "https://handbook.fide.com/chapter/E012023"
+    type: "other"
+    relationship: "background"
+    location: "Articles 9.2, 9.3 and 9.6"
+    note: "Motivation for repetition and move-count draw rules; the Lean valid-claim action abstracts tournament procedure."
+
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-conjectures/pull/5216"
+    relationship: "builds-on"
+    note: "Chess definitions-only extraction pinned at revision a570f2e4e3d46b70799ce468c28a3bb333984a13, with statement comparison at 5ebc781ab34b862f202b996b41ee51fa8b4a2c1e."
+  - id: "https://github.com/ElodinLaarz/solve-chess/tree/f39d5c0439e9686ae1fc5a6130a25650570db3b9"
+    relationship: "other"
+    note: "Related independent development of fixed-history game-value reductions. Its positional-policy quantifiers and draw announcement action space differ."
+
+status:
+  scope: >-
+    Exact suffix thresholds for the specified observation, action and
+    reachable-history model. Value comparisons concern live reachable games.
+    This covers neither arbitrary memory encodings nor efficient algorithms.
+    Claiming is an atomic valid-claim action with existential legality;
+    explicit announcement selection, draw by agreement, resignation and
+    physical tournament procedures are outside scope.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+  main_results:
+    - declaration: "Chess.History.winning_memory"
+      file: "ChessPerfectPlay/Chess5154/WinningMemory.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound", "Classical.choice"]
+      comparator_config: "comparator.json"
+    - declaration: "Chess.History.winning_claim_memory"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound", "Classical.choice"]
+      comparator_config: "comparator.json"
+    - declaration: "Chess.History.enriched_memory"
+      file: "ChessPerfectPlay/Chess5154/WinningMemory.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound", "Classical.choice"]
+      comparator_config: "comparator.json"
+    - declaration: "Chess.History.optimal_informed"
+      file: "ChessPerfectPlay/Chess5154/SharedChoice.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound", "Classical.choice"]
+      comparator_config: "comparator.json"
+    - declaration: "Chess.History.optimal_plain"
+      file: "ChessPerfectPlay/Chess5154/OptimalMemory.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound", "Classical.choice"]
+      comparator_config: "comparator.json"
+    - declaration: "Chess.History.value_memory"
+      file: "ChessPerfectPlay/Chess5154/ValueMemory.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound", "Classical.choice"]
+      comparator_config: "comparator.json"
+    - declaration: "Chess.History.claim_value_memory"
+      file: "ChessPerfectPlay/Chess5154/ValueMemory.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound", "Classical.choice"]
+      comparator_config: "comparator.json"
+
+automation:
+  methods:
+    - method: "agent"
+      framework: "OpenAI Codex"
+      models: ["gpt-6.2-sol", "gpt-6.3-astra"]
+      tool_setup: >-
+        OpenAI Codex assisted with proof development and Lean formalization.
+        It also assisted with executable witness tests, module-system porting,
+        verification, literature review and submission preparation. The
+        preparation used GPT-6.2 Sol and two GPT-6.3 Astra review contexts.
+  notes: >-
+    See verification/REPORT.md and source-provenance.json for the verification
+    record and source hashes.
+
+fidelity:
+  divergences: >-
+    The core chess definitions are from the pinned Formal Conjectures model.
+    The port changes module visibility and proof syntax. To make the
+    generated seat-selector term agree in Challenge and Solution, it uses
+    the explicit Color.casesOn recursor whose two cases agree with the
+    original match. The six existing theorem statements retain their original
+    hypotheses and conclusions. The seventh theorem makes the claim-bit-only
+    winning-policy corollary explicit. Draw claims are abstract unconditional
+    actions when legal, including when the corresponding rule is witnessed
+    by an announced legal next move. Literal tournament announcements would
+    require separate treatment. Equality of observed positions includes the
+    raw en passant field and halfmove clock. Repetition equality compares legal
+    en passant possibilities and omits the clock. The claimed thresholds
+    are for fixed windows of full positions.
+
+review:
+  status: "agent-reviewed"
+  reviewers:
+    - "OpenAI Codex, GPT-6.3 Astra (Extra High), fresh-context independent review"
+  notes: >-
+    An independent fresh-context agent review passed with editorial
+    qualifications and identified no scientific blocker for the seven
+    stated theorems. The proof-source hashes are recorded in
+    verification/reviewed-proof.sha256. Local Comparator accepted the
+    exact statements, and the Lean, con-ron and NanoDa kernels accepted
+    the Solution export in explicit local-export mode on macOS. That mode
+    lacks the hosted sandbox. See verification/REPORT.md.
+
+acknowledgements: >-
+  The Formal Conjectures Authors supplied the chess definitions. We thank
+  the Lean and Mathlib contributors. Related results and source provenance
+  are recorded in novelty-audit.md.

@@ -1,0 +1,7 @@
+The chess model derives from Google DeepMind's Formal Conjectures project.
+Original copyright 2026 The Formal Conjectures Authors (Apache-2.0).
+Source revision: a570f2e4e3d46b70799ce468c28a3bb333984a13.
+Statement comparison: PR 5216, revision 5ebc781ab34b862f202b996b41ee51fa8b4a2c1e.
+
+OpenAI Codex was used for Lean formalization. See source-provenance.json
+for source hashes and porting details.

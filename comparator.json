@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Chess.History.winning_memory",
+    "Chess.History.winning_claim_memory",
+    "Chess.History.enriched_memory",
+    "Chess.History.optimal_informed",
+    "Chess.History.optimal_plain",
+    "Chess.History.value_memory",
+    "Chess.History.claim_value_memory"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
