@@ -151,11 +151,13 @@ fidelity:
     are for fixed windows of full positions.
 
 review:
-  status: "agent-reviewed"
+  status: "author-reviewed"
   reviewers:
+    - "Bo Cowgill (responsible author and maintainer)"
     - "OpenAI Codex, GPT-6.3 Astra (Extra High), fresh-context independent review"
   notes: >-
-    An independent fresh-context agent review passed with editorial
+    Bo Cowgill confirmed that he reviewed the result. An independent
+    fresh-context agent review passed with editorial
     qualifications and identified no scientific blocker for the seven
     stated theorems. The proof-source hashes are recorded in
     verification/reviewed-proof.sha256. Local Comparator accepted the

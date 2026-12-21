@@ -45,4 +45,7 @@ Independent review report SHA-256:
 
 The current repository page and metadata have been edited for public
 presentation; the dated local build and Comparator logs concern the
-unchanged proof sources. Hosted Palomar verification has yet to take place.
+unchanged proof sources. The initial public snapshot
+`810181fb6cea9cd02c6f04cbe10e834b03c8daf9` passed
+[hosted Palomar mechanical verification](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/50702778040).
+The author-review metadata revision requires its own exact-commit verification.
